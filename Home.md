@@ -4,14 +4,17 @@ Welcome to the internetcafe_gateway wiki!
 This project aims to create an Internet café management system that includes a billing component, a website for client interaction, a print server, and a proxy server for content filtering and caching.
 
 ## Hardware and Software Requirements
+### Hardware 
 * Windows computers for client machines
 * Linux computer for server management
 * Canon Pixma TS3100 series printer
 * Google Cloud for hosting a virtual Linux machine
+### Sofware
 * CaféPilot for billing and client management
 * Java (JRE 1.8) for running CaféPilot
 * Squid proxy server for content filtering and caching
 * Common Unix Print System(CUPS)
+* Web server software (Apache)
 ## Installation
 ### CUPS Print Server
 1. Install CUPS print server on the Linux computer using the following command:
@@ -46,14 +49,28 @@ This project aims to create an Internet café management system that includes a 
 * Run the following command to start the CaféPilot server:
 >     java -jar cafepilot_server.jar
 * Log in as an admin, create user accounts for café clients, and set their usage time.
+3. allow incoming connections
+* Check if the firewall is active on the linux machine:
+>     sudo ufw status
+* If firewall is active, allow incoming connections to cafepilot server port:
+>     sudo ufw allow 31002/tcp
+>     sudo ufw allow 31003/tcp
+* Verify that firewall rule was added:
+>     sudo ufw status
+
 * Download and run CaféPilot client on Windows client machines as in Linux server machine.
 * Configure the client to connect to the Linux server by providing the server's IP address.
+* Clients can now log in on the Windows client machines using their accounts created on the Linux server.
 ### Website
 1. Create a website and host it on the Linux server:
 
 * Install Apache on the Linux server machine.
+>    sudo apt-get update
+>    sudo apt-get install apache2
+
 * Place website files in the appropriate web server directory (/var/www/html).
 * Configure the web server to serve the website by running the following command:
+>    sudo systemctl start apache2
 
 2. Configure client machines to automatically go to the website as the default webpage on browsers:
 * Adjust the browser settings on each Windows client machine to set the website as the default homepage.
