@@ -31,7 +31,7 @@ This project aims to create an Internet café management system that includes a 
 4. Verify that the printer is shared by accessing it from a Windows client machine.
 ### Squid Proxy Server
 1. Create a virtual Linux machine on Google cloud and install Squid proxy server on it:
-* Create a new virtual machine on Google Cloud and install a debian Linux distribution on it
+* Create a new virtual machine on Google Cloud and install a centOS 7 Linux distribution on it
 * Update the package index and install Squid:
 >     sudo apt-get update
 >     sudo apt-get install squid
