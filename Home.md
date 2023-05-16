@@ -25,3 +25,39 @@ This project aims to create an Internet café management system that includes a 
      Order allow,deny
      Allow from all
     </Location>
+4. Verify that the printer is shared by accessing it from a Windows client machine.
+### Squid Proxy Server
+1. Create a virtual Linux machine on Google cloud and install Squid proxy server on it:
+* Create a new virtual machine on Google Cloud and install a debian Linux distribution on it
+* Update the package index and install Squid:
+   sudo apt-get update
+   sudo apt-get install squid
+2. Create and enable firewall rule that allows connection from LAN network.
+3. Configure firewall rules on the proxy to block access to YouTube:
+* Edit the Squid configuration file (/etc/squid/squid.conf) and add the following lines:
+   acl youtube dstdomain .youtube.com
+   http_access deny youtube
+4. Configure client machines to use the cloud-based proxy server:
+* Edit the network settings on each Windows client machine and set the proxy server to the IP address of the Google Cloud virtual machine.
+### CaféPilot Billing and Client Management
+1. Install Java Runtime Environment (JRE) 1.8 on both Linux server and Windows client machines.
+2. Download and CaféPilot server on Linux server machine:
+* Open a terminal and navigate to the installation directory.
+* Run the following command to start the CaféPilot server:
+   java -jar cafepilot_server.jar
+* Log in as an admin, create user accounts for café clients, and set their usage time.
+* Download and run CaféPilot client on Windows client machines as in Linux server machine.
+* Configure the client to connect to the Linux server by providing the server's IP address.
+### Website
+1. Create a website and host it on the Linux server:
+
+* Install Apache on the Linux server machine.
+* Place website files in the appropriate web server directory (/var/www/html).
+* Configure the web server to serve the website by running the following command:
+
+2. Configure client machines to automatically go to the website as the default webpage on browsers:
+* Adjust the browser settings on each Windows client machine to set the website as the default homepage.
+
+## Conclusion
+
+The Internet café management system has been successfully set up, including the print server, proxy server, billing system, and website. Clients can now access the internet, print documents, and enjoy a filtered browsing experience. The system provides efficient client management and billing capabilities.
