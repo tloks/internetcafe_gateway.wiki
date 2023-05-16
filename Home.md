@@ -44,7 +44,7 @@ This project aims to create an Internet café management system that includes a 
 2. Download and CaféPilot server on Linux server machine:
 * Open a terminal and navigate to the installation directory.
 * Run the following command to start the CaféPilot server:
-   java -jar cafepilot_server.jar
+   > java -jar cafepilot_server.jar
 * Log in as an admin, create user accounts for café clients, and set their usage time.
 * Download and run CaféPilot client on Windows client machines as in Linux server machine.
 * Configure the client to connect to the Linux server by providing the server's IP address.
