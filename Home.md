@@ -35,8 +35,8 @@ This project aims to create an Internet café management system that includes a 
 2. Create and enable firewall rule that allows connection from LAN network.
 3. Configure firewall rules on the proxy to block access to YouTube:
 * Edit the Squid configuration file (/etc/squid/squid.conf) and add the following lines:
-> acl youtube dstdomain .youtube.com
-> http_access deny youtube
+>     acl youtube dstdomain .youtube.com
+>     http_access deny youtube
 4. Configure client machines to use the cloud-based proxy server:
 * Edit the network settings on each Windows client machine and set the proxy server to the IP address of the Google Cloud virtual machine.
 ### CaféPilot Billing and Client Management
@@ -44,7 +44,7 @@ This project aims to create an Internet café management system that includes a 
 2. Download and CaféPilot server on Linux server machine:
 * Open a terminal and navigate to the installation directory.
 * Run the following command to start the CaféPilot server:
-> java -jar cafepilot_server.jar
+>     java -jar cafepilot_server.jar
 * Log in as an admin, create user accounts for café clients, and set their usage time.
 * Download and run CaféPilot client on Windows client machines as in Linux server machine.
 * Configure the client to connect to the Linux server by providing the server's IP address.
