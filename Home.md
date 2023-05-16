@@ -49,7 +49,7 @@ This project aims to create an Internet café management system that includes a 
 >     acl youtube dstdomain .youtube.com
 >     http_access deny youtube
 4. Configure client machines to use the cloud-based proxy server:
-* Update the network settings on each Windows client machine and set the proxy server to the IP address of the Google Cloud virtual machine and port (3128).
+* Update the network settings on each Windows client machine and set the proxy server to the IP address of the Google Cloud virtual machine (34.125.146.158) and port (3128).
 * start using the proxy to access the internet.
 
 ### CaféPilot Billing and Client Management
