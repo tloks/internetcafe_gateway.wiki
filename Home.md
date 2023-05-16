@@ -30,8 +30,8 @@ This project aims to create an Internet café management system that includes a 
 1. Create a virtual Linux machine on Google cloud and install Squid proxy server on it:
 * Create a new virtual machine on Google Cloud and install a debian Linux distribution on it
 * Update the package index and install Squid:
-> sudo apt-get update
-> sudo apt-get install squid
+> <sudo apt-get update
+> sudo apt-get install squid>
 2. Create and enable firewall rule that allows connection from LAN network.
 3. Configure firewall rules on the proxy to block access to YouTube:
 * Edit the Squid configuration file (/etc/squid/squid.conf) and add the following lines:
