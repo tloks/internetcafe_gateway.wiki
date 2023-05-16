@@ -35,7 +35,15 @@ This project aims to create an Internet café management system that includes a 
 * Update the package index and install Squid:
 >     sudo apt-get update
 >     sudo apt-get install squid
-2. Create and enable firewall rule that allows connection from LAN network.
+2. Configure firewall rule on the proxy to allow connection from LAN network.
+* Edit firewall the squid configuration file (/etc/squid/squid.conf):
+>     cd /etc/squid
+>     sudo nano squid.conf
+* Add the following lines in squid.conf:
+>     acl interneCafe 192.168.2.0/24
+>     http_access allow internetCafe
+* Save the changes and run the following command: 
+>     service squid restart
 3. Configure firewall rules on the proxy to block access to YouTube:
 * Edit the Squid configuration file (/etc/squid/squid.conf) and add the following lines:
 >     acl youtube dstdomain .youtube.com
