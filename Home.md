@@ -65,12 +65,12 @@ This project aims to create an Internet café management system that includes a 
 1. Create a website and host it on the Linux server:
 
 * Install Apache on the Linux server machine.
->    sudo apt-get update
->    sudo apt-get install apache2
+>     sudo apt-get update
+>     sudo apt-get install apache2
 
 * Place website files in the appropriate web server directory (/var/www/html).
 * Configure the web server to serve the website by running the following command:
->    sudo systemctl start apache2
+>     sudo systemctl start apache2
 
 2. Configure client machines to automatically go to the website as the default webpage on browsers:
 * Adjust the browser settings on each Windows client machine to set the website as the default homepage.
