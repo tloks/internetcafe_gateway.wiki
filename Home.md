@@ -1,4 +1,4 @@
-Welcome to the internetcafe_gateway wiki!
+
 # Project: An Internet Café Management System
 ## Overview
 This project aims to create an Internet café management system that includes a billing component, a website for client interaction, a print server, and a proxy server for content filtering and caching.
@@ -35,12 +35,12 @@ This project aims to create an Internet café management system that includes a 
 * Update the package index and install Squid:
 >     sudo apt-get update
 >     sudo apt-get install squid
-2. Configure the proxy to allow connection from my LAN network only and to do filtering.
-* Edit firewall the squid configuration file (/etc/squid/squid.conf):
+2. Configure firewall rules on the proxy to allow connection from my LAN network only and do filtering.
+* Edit configuration file (/etc/squid/squid.conf):
 >     sudo nano /etc/squid/squid.conf
 
 * Add the following lines in squid.conf:
->     #deny outgoing connection to youtube
+>     #deny outgoing connections to youtube
 >     acl youtube dstdomain .youtube.com
 >     http_access deny youtube
 >     http_access allow all
@@ -50,11 +50,11 @@ This project aims to create an Internet café management system that includes a 
 >     http_access allow localnet
 >     http_access deny all
 
->     #allow connection through port 3128
+>     #allow clients connections through port 3128
 >     http_port 3128
 >     forwarded_for delete
 
->     #Caching
+>     #Enable Caching
 >     cache_dir aufs /var/spool/squid 10000 16 256
 * Save the changes and run the following command: 
 >     service squid restart
