@@ -52,7 +52,6 @@ This project aims to create an Internet café management system that includes a 
 
 >     #allow clients connections through port 3128
 >     http_port 3128
->     forwarded_for delete
 
 >     #Enable Caching
 >     cache_dir aufs /var/spool/squid 10000 16 256
