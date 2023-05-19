@@ -58,11 +58,8 @@ This project aims to create an Internet café management system that includes a 
 >     cache_dir aufs /var/spool/squid 10000 16 256
 * Save the changes and run the following command: 
 >     service squid restart
-3. Configure firewall rules on the proxy to block access to YouTube:
-* Edit the Squid configuration file (/etc/squid/squid.conf) and add the following lines:
->     acl youtube dstdomain .youtube.com
->     http_access deny youtube
-4. Configure client machines to use the cloud-based proxy server:
+
+3. Configure client machines to use the cloud-based proxy server:
 * Update the network settings on each Windows client machine and set the proxy server to the IP address of the Google Cloud virtual machine (34.125.146.158) and port (3128).
 * start using the proxy to access the internet.
 
