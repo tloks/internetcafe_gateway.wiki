@@ -94,6 +94,11 @@ This project aims to create an Internet café management system that includes a 
 
 2. Configure client machines to automatically go to the website as the default webpage on browsers:
 * Adjust the browser settings on each Windows client machine to set the website as the default homepage.
+## Troubleshooting 
+*     If the print server is not functioning properly, ensure that the printer drivers are correctly installed and that the Linux machine is sharing the printer with other computers.
+*     If the Squid proxy server is not filtering content as intended, review the firewall rules and ensure they correctly block access to YouTube.
+*     If CaféPilot is not working as expected, verify that Java (JRE 1.8) is installed correctly on both the Linux server and Windows client machines. Check the CaféPilot documentation for further troubleshooting steps.
+*     If the website is not accessible or not loading as the default homepage, confirm that the website files are hosted correctly on the Linux server and that the client machines' browser settings are configured properly.
 
 ## Conclusion
 
