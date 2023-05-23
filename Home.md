@@ -103,3 +103,46 @@ This project aims to create an Internet café management system that includes a 
 ## Conclusion
 
 The Internet café management system has been successfully set up, including the print server, proxy server, billing system, and website. Clients can now access the internet, print documents, and enjoy a filtered browsing experience. The system provides efficient client management and billing capabilities.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
