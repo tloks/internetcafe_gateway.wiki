@@ -161,5 +161,3 @@ The Internet café management system has been successfully set up, including the
 
 
 
-
-sasasa
